@@ -58,10 +58,6 @@ Frontend interface for users to interact with the platform.
 The easiest way to run the entire Open MSocial platform is using Docker Compose:
 
 ```bash
-# Clone the repository
-git clone https://github.com/TuanVuNguyen89/open-msocial.git
-cd open-msocial
-
 # Build and start all services
 docker-compose up
 ```
